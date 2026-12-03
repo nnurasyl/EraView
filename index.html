@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EraStreetView — Алматы</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="brand"><span class="mark" aria-hidden="true">e</span>EraStreetView</div><span class="country">Казахстан · Алматы</span></header>
+<main>
+  <section id="catalog" aria-labelledby="catalog-title">
+    <div class="intro"><div><p class="eyebrow">Городские прогулки</p><h1 id="catalog-title">По улицам Алматы<span>.</span></h1></div><p>Выбери место и осмотрись вокруг.</p></div>
+    <div id="places"></div>
+  </section>
+  <section id="walk" hidden aria-labelledby="place-title">
+    <button id="back">‹ &nbsp; Все места</button>
+    <div class="walk-head"><h1 id="place-title" tabindex="-1"></h1><a id="external" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></div>
+    <div id="viewer"></div>
+    <p class="hint">Потяни панораму мышью или пальцем, чтобы оглядеться. Нажимай на стрелки на дороге, чтобы идти дальше.</p>
+  </section>
+  <noscript>Для выбора прогулки включи JavaScript в браузере.</noscript>
+</main>
+<footer>Панорамы предоставлены Яндекс Картами</footer>
+<script src="app.js"></script>
+</html>
